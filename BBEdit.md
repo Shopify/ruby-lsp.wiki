@@ -1,1 +1,1 @@
-.
+See https://github.com/Shopify/ruby-lsp/issues/2365 for the latest information.
